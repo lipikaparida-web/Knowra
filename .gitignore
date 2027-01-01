@@ -1,0 +1,32 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# KNOWRA database and generated files
+backend/data/
+*.db
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+
+# IDE and editor
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Python test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/

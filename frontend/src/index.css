@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/*
+ * Tailwind CSS v4 design tokens for KNOWRA.
+ * Defining colors in @theme automatically generates utility classes
+ * such as bg-canvas, text-charcoal, border-border, and bg-accent-soft.
+ */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
+  /* Neutral off-white surfaces */
+  --color-canvas: #faf9f6;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f3f1ec;
+
+  /* Subtle warm borders */
+  --color-border: #e6e2da;
+  --color-border-strong: #d5cfc4;
+
+  /* Charcoal typography */
+  --color-charcoal: #1e1d1b;
+  --color-charcoal-muted: #5c5852;
+  --color-charcoal-subtle: #858078;
+
+  /* Muted terracotta / orange accent */
+  --color-accent: #c96a3b;
+  --color-accent-hover: #b35b30;
+  --color-accent-soft: #f6eae3;
+  --color-accent-border: #e8cbb9;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
